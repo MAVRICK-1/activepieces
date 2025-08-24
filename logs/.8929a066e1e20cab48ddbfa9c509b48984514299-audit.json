@@ -9,6 +9,11 @@
             "date": 1754837256477,
             "name": "logs/scrapeless-2025-08-10.log",
             "hash": "8971b3eed0adabb2654ec4d6bd8b682d37db6ca2b7ce37845d7ed0ffb8986185"
+        },
+        {
+            "date": 1756050813268,
+            "name": "logs/scrapeless-2025-08-24.log",
+            "hash": "9ce0e4a3fffa6810dd6c3a2b4ed5f0eaafe8bd9505592d5cc1dfa0852ded911c"
         }
     ],
     "hashType": "sha256"
